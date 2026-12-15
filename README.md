@@ -1,16 +1,27 @@
-## Hi there 👋
+# Sarah Rina Berzon
+### AI & Full Stack Developer
 
-<!--
-**sarinaHaberfeld/sarinaHaberfeld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI & Full Stack Developer with 3.5 years of hands-on experience designing, developing, and delivering end-to-end software solutions.
 
-Here are some ideas to get you started:
+I specialize in building production-ready applications, AI-powered solutions, backend systems, and modern web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Technical Skills**
+- Languages: Python, JavaScript, TypeScript, C#
+- Frontend: React, Angular
+- Backend: Django, Flask, Node.js, .NET
+- Databases: SQL Server, MySQL, MongoDB
+- Cloud: AWS
+- AI: LLMs, Prompt Engineering, LangChain, Ollama
+- APIs: REST APIs and system integrations
+
+**Professional Highlights**
+- End-to-end development of production applications.
+- AI-powered chatbot development and LLM integrations.
+- Full Stack architecture, implementation, and deployment.
+- Experience translating business requirements into technical solutions.
+
+**Featured Project**
+
+[VitalisCare](https://vitaliscare.ai/) – End-to-end development of a production platform, serving as the sole developer.
+
+
